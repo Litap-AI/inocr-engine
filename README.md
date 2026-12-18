@@ -1,6 +1,6 @@
 # InOCR Engine
 
-**A local-first OCR workspace for public information boards, scanned documents and images.**
+**A local-first OCR workspace for scanned documents and images.**
 
 InOCR Engine is an independent application interface built around the official [Datalab Indra OCR](https://github.com/datalab-to/indra) package. It provides a visual workspace to process images and PDF documents locally, inspect detected text regions and layout blocks, and export OCR results.
 
@@ -130,7 +130,7 @@ OCR output is a machine-generated transcription, not verified ground truth. Alwa
 
 ## Authorship and upstream acknowledgements
 
-**InOCR Engine was created by Rohit Patil.** The application interface, integration and project presentation are maintained independently.
+**InOCR Engine was created by Rohit Manikrao Patil.** The application interface, integration and project presentation are maintained independently.
 
 We acknowledge **Datalab** and the **Indra OCR development team and contributors** for creating and maintaining the underlying OCR engine, recognition and layout models, pretrained assets and supporting open-source tooling.
 
