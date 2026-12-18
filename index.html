@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InOCR Engine | Visual OCR Inspection</title>
+<meta name="description" content="InOCR Engine is an independent visual OCR inspection application for images and PDFs, powered by Datalab's Indra OCR.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#080f1d;--panel:#111e31;--line:#263b58;--text:#edf3ff;--muted:#aabbd2;--blue:#83bfff;--cyan:#76d9e7}
+body{margin:0;background:radial-gradient(ellipse at 85% 0%,#19375b 0,transparent 36%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.65}
+header{padding:22px 8%;border-bottom:1px solid var(--line)}
+.logo{font-size:22px;font-weight:750;color:var(--blue)}
+main{max-width:1080px;margin:auto;padding:80px 24px}
+.tag{color:var(--cyan);font-size:13px;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(44px,7vw,68px);line-height:1.08;margin:20px 0;letter-spacing:-2px}
+h1 span{color:var(--blue)}
+.intro{font-size:19px;color:var(--muted);max-width:700px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0}
+a.btn{padding:13px 20px;border-radius:9px;text-decoration:none;font-weight:bold;display:inline-block}
+.primary{background:linear-gradient(110deg,#91c5ff,#76d9e7);color:#07111f}
+.secondary{border:1px solid #526783;color:var(--text)}
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+.pill{border:1px solid var(--line);border-radius:99px;padding:4px 11px;color:#c4d7ef;font-size:12px}
+section{margin-top:76px}
+h2{font-size:30px;line-height:1.2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:linear-gradient(145deg,#14243a,#0e1929);border:1px solid var(--line);border-radius:13px;padding:22px}
+.card h3{color:#9bcaff;margin:0 0 8px}
+.card p{color:var(--muted);margin:0}
+.note{padding:20px;border-left:3px solid var(--cyan);background:#102438;color:#c7d8eb;border-radius:6px}
+code{color:var(--blue);background:#16253a;padding:3px 6px;border-radius:5px}
+footer{border-top:1px solid var(--line);padding:28px 8%;color:#9aabc2;font-size:13px}
+a.inline{color:#9bcaff}
+@media(max-width:600px){main{padding:55px 20px}header{padding:18px 20px}}
+</style>
+</head>
+<body>
+<header><div class="logo">▤ InOCR Engine</div></header>
+<main>
+<div class="tag">Independent OCR Application · Version 0.3.0</div>
+<h1>See what <span>your OCR sees.</span></h1>
+<p class="intro">InOCR Engine is a visual OCR inspection application for images and PDF documents. Extract text, inspect detected regions and layout blocks, and export structured results.</p>
+<div class="buttons">
+<a class="btn primary" href="https://huggingface.co/Litap007/inocr-engine">↓ Download Application</a>
+<a class="btn secondary" href="#features">Explore Features</a>
+</div>
+<div class="pills"><span class="pill">Local execution</span><span class="pill">Image + PDF</span><span class="pill">MIT application code</span></div>
+<section id="features">
+<h2>Built for visual OCR inspection</h2>
+<div class="grid">
+<div class="card"><h3>Image &amp; PDF OCR</h3><p>Extract text from supported images and PDF documents.</p></div>
+<div class="card"><h3>Visual Inspector</h3><p>Inspect detected text regions using bounding-box overlays.</p></div>
+<div class="card"><h3>Layout Diagnostics</h3><p>Explore line-level results, coordinates and layout blocks.</p></div>
+<div class="card"><h3>Export Results</h3><p>Download recognized content in Markdown, TXT and JSON formats.</p></div>
+<div class="card"><h3>Local Execution</h3><p>Run OCR on your own computer. This website does not process your documents.</p></div>
+<div class="card"><h3>Reusable Engine</h3><p>Reuse the initialized OCR engine during an application session.</p></div>
+</div>
+</section>
+<section>
+<h2>How to get started</h2>
+<div class="grid">
+<div class="card"><h3>01 · Download</h3><p>Get the InOCR Engine package from our <a class="inline" href="https://huggingface.co/Litap007/inocr-engine">Hugging Face Model repository</a>.</p></div>
+<div class="card"><h3>02 · Install</h3><p>Install Python and the dependencies described in the package README.</p></div>
+<div class="card"><h3>03 · Run locally</h3><p>Launch the application with <code>python -m streamlit run main.py</code>.</p></div>
+</div>
+</section>
+<section>
+<h2>Technology &amp; Attribution</h2>
+<div class="note"><strong>Created by Rohit Patil.</strong><br>InOCR Engine is an independent application powered by <a class="inline" href="https://github.com/datalab-to/indra">Datalab's Indra OCR</a>. It is not affiliated with or endorsed by Datalab. Upstream OCR software and model weights retain their respective licenses and attribution requirements.</div>
+</section>
+</main>
+<footer>© 2026 Rohit Patil · InOCR Engine · Original application code licensed under MIT.</footer>
+</body>
+</html>
