@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets and local settings
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Model caches and large artifacts
+.cache/
+.huggingface/
+models/
+*.onnx
+*.safetensors
+*.pt
+*.pth
+
+# Local data and outputs
+data/
+samples/private/
+outputs/
+results/
+*.jsonl
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit runtime
+.streamlit/credentials.toml
+
+# Temporary uploads and generated artifacts
+tmp/
+temp/
+*.log
