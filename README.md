@@ -11,6 +11,8 @@ InOCR Engine is an independent application interface built around the official [
 - **Hugging Face Model repository:** https://huggingface.co/Litap007/inocr-engine
 - **Hugging Face Static Space:** https://huggingface.co/spaces/Litap007/Inocr-engine
 
+[![InOCR Engine v0.3.0](docs/main-interface.png)](https://huggingface.co/spaces/Litap007/Inocr-engine)
+
 ## Features
 
 - Upload multiple board images and PDF documents.
