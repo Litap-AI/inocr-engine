@@ -25,7 +25,7 @@ InOCR Engine is an independent application interface built around the official [
 
 ## Preview
 
-The application includes a Visual OCR Inspector that displays the original image or PDF page alongside line or layout-block overlays. Add screenshots of the running application to `docs/screenshots/` and update this section when preparing a visual release gallery.
+The application includes a Visual OCR Inspector that displays the original image or PDF page alongside line or layout-block overlays. Add screenshots of the running application to `docs/main-interface.png/` and update this section when preparing a visual release gallery.
 
 ## Requirements
 
